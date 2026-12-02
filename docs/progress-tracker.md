@@ -6,7 +6,7 @@ Update the **Status** column every day: ⬜ Not started · 🟡 In progress · �
 |---|---|---|---|---|---|
 | 1 | Thu 03 Dec 2026 | Phase 0 | Requirements breakdown & GitHub repo | 🟡 | Repo, branches, labels, issues #1–#9, requirements map done. Project board + private visibility pending (manual). |
 | 2 | Fri 04 Dec 2026 | Phase 0 | Next.js project scaffold | ✅ | Next.js 16 + TS + Tailwind 4 + ESLint, Prettier, .editorconfig, .nvmrc (22), folder structure, .env.example. lint/typecheck/build pass. |
-| 3 | Sat 05 Dec 2026 | Phase 0 | Connect Vercel & first deployment | ⬜ | |
+| 3 | Sat 05 Dec 2026 | Phase 0 | Connect Vercel & first deployment | 🟡 | `/api/health`, `vercel.json` (bom1, main+dev deploys), `docs/vercel-setup.md` done. Vercel import, env vars, dev→main merge + live URL check pending (account side). |
 | 4 | Sun 06 Dec 2026 | — | Buffer & weekly review | ⬜ | |
 | 5 | Mon 07 Dec 2026 | Phase 0 | Database: Postgres + Prisma | ⬜ | |
 | 6 | Tue 08 Dec 2026 | Phase 0 | CI pipeline & test setup | ⬜ | |
