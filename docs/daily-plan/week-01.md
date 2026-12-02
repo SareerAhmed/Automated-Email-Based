@@ -44,11 +44,11 @@
 **Est. time:** 3–4 h
 
 ### Tasks
-- [ ] `npx create-next-app@latest tasklog --ts --app --tailwind --eslint --src-dir --import-alias "@/*"`
-- [ ] Add Prettier + `prettier-plugin-tailwindcss`, `.editorconfig`, `.nvmrc` (Node 22 LTS)
-- [ ] Create folder structure from `01-architecture.md` (`src/lib`, `src/server`, `src/app/(admin)` …)
-- [ ] Add `.env.example` with all variables listed in architecture doc
-- [ ] Push to `dev`
+- [x] `npx create-next-app@latest tasklog --ts --app --tailwind --eslint --src-dir --import-alias "@/*"`
+- [x] Add Prettier + `prettier-plugin-tailwindcss`, `.editorconfig`, `.nvmrc` (Node 22 LTS)
+- [x] Create folder structure from `01-architecture.md` (`src/lib`, `src/server`, `src/app/(admin)` …)
+- [x] Add `.env.example` with all variables listed in architecture doc
+- [x] Push to `dev`
 
 **Done when:** `npm run dev`, `npm run lint`, `npm run build` all pass locally
 

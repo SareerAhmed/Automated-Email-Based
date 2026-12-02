@@ -14,6 +14,27 @@ TaskLog reads emails from a dedicated mailbox, pulls out the task text and the d
 4. Tick the tasks and update `docs/progress-tracker.md`.
 5. On Sunday, merge `dev` → `main` so it goes to production.
 
+## Local development
+
+Requires **Node 22** (see `.nvmrc`).
+
+```bash
+nvm use            # Node 22
+npm install
+cp .env.example .env.local   # fill in values as features need them
+npm run dev        # http://localhost:3000
+```
+
+| Script | What it does |
+|---|---|
+| `npm run dev` | Start the dev server |
+| `npm run build` | Production build |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | Generate route types, then `tsc --noEmit` |
+| `npm run format` / `format:check` | Prettier (with Tailwind class sorting) |
+
+Folder layout follows [docs/01-architecture.md](docs/01-architecture.md#folder-structure). Empty folders hold a `.gitkeep` until their phase fills them.
+
 ## Documents
 
 | File | Purpose |
